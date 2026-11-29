@@ -5,7 +5,7 @@ A interface foi inspirada nos aplicativos de clima do Android.
 
 ![Ícone do aplicativo](ClimaTempo.ico)
 
-> **Status:** o código foi escrito e revisado, mas ainda não foi compilado em um ambiente com Lazarus. Se aparecer algum erro na primeira compilação, ele deve ser pequeno de corrigir.
+> **Status:** o código foi escrito e revisado, compilado e testado.
 
 ## Funcionalidades
 
