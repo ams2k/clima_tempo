@@ -28,12 +28,12 @@ A interface foi inspirada nos aplicativos de clima do Android.
 |---|---|
 | Lazarus | 2.0 ou superior |
 | Free Pascal | 3.2 ou superior (usa `opensslsockets`) |
-| Sistema | Windows, Linux (e outros alvos suportados pela LCL) |
+| Sistema | Linux, Windows (e outros alvos suportados pela LCL) |
 
 **HTTPS:**
 
-- **Windows:** copie as DLLs do OpenSSL 1.1.1 (`libssl-1_1-x64.dll` e `libcrypto-1_1-x64.dll` para 64 bits) para a pasta do `.exe`.
 - **Linux:** instale o pacote `libssl` do sistema.
+- **Windows:** copie as DLLs do OpenSSL 1.1.1 (`libssl-1_1-x64.dll` e `libcrypto-1_1-x64.dll` para 64 bits) para a pasta do `.exe`.
 - Se o HTTPS falhar, o programa tenta automaticamente `http://wttr.in`.
 
 
@@ -59,7 +59,7 @@ https://wttr.in/<local>?format=j1&lang=pt
 
 ## Dados salvos no computador
 
-O aplicativo grava na pasta de configuração do usuário (`GetAppConfigDir`), por exemplo `%LOCALAPPDATA%\ClimaTempo\` no Windows e `~/.config/ClimaTempo/` no Linux:
+O aplicativo grava na pasta de configuração do usuário (`GetAppConfigDir`), por exemplo  `~/.config/ClimaTempo/` no Linux e `%LOCALAPPDATA%\ClimaTempo\` no Windows:
 
 - `settings.ini`: unidade (°C/°F), última cidade e favoritos.
 - `lastreport.json`: último resultado recebido, usado no modo offline.
@@ -74,4 +74,4 @@ O aplicativo grava na pasta de configuração do usuário (`GetAppConfigDir`), p
 ## Licença e créditos
 
 - Dados meteorológicos: [wttr.in](https://github.com/chubin/wttr.in) (serviço de terceiros; respeite os limites de uso do serviço).
-- Licença: Free, use por sua conta e risco.
+- Licença: Free. Use por sua conta e risco.
